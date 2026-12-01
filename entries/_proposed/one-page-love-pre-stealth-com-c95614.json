@@ -1,0 +1,109 @@
+{
+  "id": "one-page-love-pre-stealth-com-c95614",
+  "source": {
+    "url": "https://pre-stealth.com",
+    "gallery": "one-page-love",
+    "harvest_date": "2026-12-01"
+  },
+  "screenshot": {
+    "full": "shots/_proposed/one-page-love-pre-stealth-com-c95614.webp",
+    "scroll": [
+      "shots/_proposed/one-page-love-pre-stealth-com-c95614__scroll0.webp",
+      "shots/_proposed/one-page-love-pre-stealth-com-c95614__scroll1.webp",
+      "shots/_proposed/one-page-love-pre-stealth-com-c95614__scroll2.webp"
+    ]
+  },
+  "scope": "single-page",
+  "tags": {
+    "industry": [
+      "venture-capital",
+      "finance",
+      "tech"
+    ],
+    "mood": [
+      "editorial",
+      "playful",
+      "luxe"
+    ],
+    "archetype": [
+      "lp-classic-converter"
+    ],
+    "awareness": [
+      "solution-aware"
+    ]
+  },
+  "patterns": [
+    {
+      "kind": "layout",
+      "note": "Full-width sections with content centered horizontally, often featuring large, detailed pixel art illustrations that span the width of the viewport."
+    },
+    {
+      "kind": "type",
+      "note": "A strong contrast between large, elegant serif headings for primary messages and smaller, clean sans-serif text for body copy and subheadings, creating an editorial feel."
+    },
+    {
+      "kind": "color",
+      "note": "Strategic use of distinct background color shifts between major sections (e.g., light blue to warm beige to deep navy) to delineate content blocks and enhance visual flow."
+    },
+    {
+      "kind": "motion",
+      "note": "Pixel art illustrations parallax as the user scrolls, moving slower than the foreground text content, creating a sense of depth. Background colors transition smoothly between sections, and new text content fades in and slides up slightly as it enters the viewport."
+    },
+    {
+      "kind": "section",
+      "note": "Major sections are introduced by large, immersive pixel art illustrations that act as visual anchors, often accompanied by a change in background color."
+    }
+  ],
+  "technique_notes": [
+    "To rebuild the parallax effect, large pixel art illustrations are positioned in the background and animated to scroll at a slower rate than the main content layer. This can be achieved using CSS transforms or JavaScript-based scroll-triggered animation libraries.",
+    "Background color transitions are implemented as smooth, animated changes between distinct color values as the user scrolls past specific viewport thresholds, creating a fluid visual progression between sections.",
+    "Content reveal animations involve text and other elements initially being hidden or slightly offset, then fading in and translating upwards into their final position as their parent section becomes visible in the viewport."
+  ],
+  "design_tokens": {
+    "palette": [
+      {
+        "hex": "#e4eef2",
+        "role": "background"
+      },
+      {
+        "hex": "#f6e7e0",
+        "role": "background"
+      },
+      {
+        "hex": "#070b1c",
+        "role": "background"
+      },
+      {
+        "hex": "#1d1d1f",
+        "role": "text"
+      },
+      {
+        "hex": "#ffffff",
+        "role": "text"
+      },
+      {
+        "hex": "#f6ead8",
+        "role": "surface"
+      }
+    ],
+    "fonts": [
+      {
+        "family": "Instrument Serif",
+        "role": "heading"
+      },
+      {
+        "family": "Inter",
+        "role": "body"
+      }
+    ],
+    "type_scale": "Oversized, elegant serif headings (~3-4x body) provide strong visual hierarchy, complemented by clean, legible sans-serif body text.",
+    "radius": "Subtle rounded corners on interactive elements like buttons and the sticky navigation bar.",
+    "spacing": "Airy and generous, particularly around large illustrations and major headings, creating a spacious and uncrowded feel."
+  },
+  "standout": "The most distinctive feature is the extensive and artful use of highly detailed pixel art illustrations as primary visual elements. These illustrations are not merely decorative but integral to the storytelling and visual identity, often incorporating parallax scrolling to create a unique blend of nostalgic charm and modern elegance.",
+  "animation_tech": [
+    "canvas",
+    "css-keyframes"
+  ],
+  "status": "proposed"
+}
