@@ -1,0 +1,119 @@
+{
+  "id": "siteinspire-maximalestudio-com-4496b4",
+  "source": {
+    "url": "https://www.maximalestudio.com",
+    "gallery": "siteinspire",
+    "harvest_date": "2026-12-02"
+  },
+  "screenshot": {
+    "full": "shots/_proposed/siteinspire-maximalestudio-com-4496b4.webp",
+    "scroll": [
+      "shots/_proposed/siteinspire-maximalestudio-com-4496b4__scroll0.webp",
+      "shots/_proposed/siteinspire-maximalestudio-com-4496b4__scroll1.webp",
+      "shots/_proposed/siteinspire-maximalestudio-com-4496b4__scroll2.webp"
+    ],
+    "pages": [
+      {
+        "url": "https://www.maximalestudio.com/projects/cg",
+        "full": "shots/_proposed/siteinspire-maximalestudio-com-4496b4__p2.webp"
+      },
+      {
+        "url": "https://www.maximalestudio.com/projects/bund",
+        "full": "shots/_proposed/siteinspire-maximalestudio-com-4496b4__p3.webp"
+      }
+    ]
+  },
+  "scope": "multi-page",
+  "tags": {
+    "industry": [
+      "architecture",
+      "interior-design",
+      "luxury-real-estate"
+    ],
+    "mood": [
+      "minimal",
+      "editorial",
+      "luxe"
+    ],
+    "archetype": [
+      "web-services-multipage"
+    ],
+    "awareness": [
+      "solution-aware"
+    ]
+  },
+  "patterns": [
+    {
+      "kind": "layout",
+      "note": "A highly asymmetrical editorial layout featuring edge-to-edge architectural photography, off-center project metadata, and generous whitespace mimicking a high-end print monograph."
+    },
+    {
+      "kind": "type",
+      "note": "Extreme contrast between delicate, ultra-thin high-fashion sans-serif navigation labels and massive, volumetric serif brand typography anchoring the footer and hero."
+    },
+    {
+      "kind": "color",
+      "note": "A strictly monochromatic, warm neutral palette derived from natural architectural materials like warm limestone, dark walnut, plaster, and soft beige tones."
+    },
+    {
+      "kind": "motion",
+      "note": "Smooth full-bleed video backgrounds transition seamlessly into high-resolution architectural image galleries with subtle scale and fade-in reveals upon scrolling."
+    },
+    {
+      "kind": "section",
+      "note": "Project showcases integrate architectural floor plans and topological maps alongside interior photography to reinforce spatial design authenticity."
+    }
+  ],
+  "technique_notes": [
+    "Employ a full-screen looping video background in the hero section with a subtle dark atmospheric gradient overlay to guarantee optimal contrast for fine serif typography.",
+    "Implement smooth scrolling inertia using a modern javascript library to give high-resolution architectural imagery and staggered gallery reveals a fluid, luxurious feel.",
+    "Build a minimalist fixed header that remains discreetly positioned against edge-to-edge imagery, utilizing subtle hover states on navigation links."
+  ],
+  "design_tokens": {
+    "palette": [
+      {
+        "hex": "#0b0b0b",
+        "role": "background"
+      },
+      {
+        "hex": "#212121",
+        "role": "surface"
+      },
+      {
+        "hex": "#f0f0f0",
+        "role": "text"
+      },
+      {
+        "hex": "#c5c5c5",
+        "role": "accent"
+      },
+      {
+        "hex": "#8b8b8b",
+        "role": "cta"
+      }
+    ],
+    "fonts": [
+      {
+        "family": "similar-to:Suisse Intl",
+        "role": "body"
+      },
+      {
+        "family": "similar-to:Inter",
+        "role": "mono"
+      },
+      {
+        "family": "similar-to:Didot",
+        "role": "display"
+      }
+    ],
+    "type_scale": "oversized dramatic display serif (~6x body) paired with delicate, tracked-out lowercase sans-serif navigation labels",
+    "radius": "sharp square corners across all image containers, buttons, and structural cards",
+    "spacing": "very airy layouts with generous vertical breathing room between architectural showcases and tight grid alignments for project metadata"
+  },
+  "standout": "The site treats digital architecture studio presentation like a high-fashion editorial print magazine, featuring an immersive video hero, monolithic branding, and integrated architectural floor plans that elevate web design into spatial storytelling.",
+  "animation_tech": [
+    "css-keyframes",
+    "video-hero"
+  ],
+  "status": "proposed"
+}
