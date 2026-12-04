@@ -1,0 +1,107 @@
+{
+  "id": "siteinspire-dashburger-ie-29334d",
+  "source": {
+    "url": "https://dashburger.ie",
+    "gallery": "siteinspire",
+    "harvest_date": "2026-12-04"
+  },
+  "screenshot": {
+    "full": "shots/_proposed/siteinspire-dashburger-ie-29334d.webp",
+    "scroll": [
+      "shots/_proposed/siteinspire-dashburger-ie-29334d__scroll0.webp",
+      "shots/_proposed/siteinspire-dashburger-ie-29334d__scroll1.webp",
+      "shots/_proposed/siteinspire-dashburger-ie-29334d__scroll2.webp"
+    ],
+    "pages": [
+      {
+        "url": "https://www.dashburger.ie/",
+        "full": "shots/_proposed/siteinspire-dashburger-ie-29334d__p2.webp"
+      },
+      {
+        "url": "https://www.dashburger.ie/menu",
+        "full": "shots/_proposed/siteinspire-dashburger-ie-29334d__p3.webp"
+      }
+    ]
+  },
+  "scope": "multi-page",
+  "tags": {
+    "industry": [
+      "food",
+      "restaurant",
+      "burger-joint"
+    ],
+    "mood": [
+      "bold",
+      "editorial",
+      "playful"
+    ],
+    "archetype": [
+      "web-services-multipage"
+    ],
+    "awareness": [
+      "solution-aware"
+    ]
+  },
+  "patterns": [
+    {
+      "kind": "layout",
+      "note": "A continuous editorial storytelling flow that alternates full-bleed food photography with immersive lifestyle imagery, breaking conventional grid structures."
+    },
+    {
+      "kind": "type",
+      "note": "Oversized, heavy italicized sans-serif typography used as structural branding elements across page sections, paired with clean technical tracking for body text."
+    },
+    {
+      "kind": "color",
+      "note": "A striking pastel pink primary canvas paired with deep black blocks and crisp white accents, creating a high-contrast culinary brand identity."
+    },
+    {
+      "kind": "motion",
+      "note": "Uses GSAP ScrollTrigger to drive continuous marquee text movement and smooth section reveals as the user scrolls down the page."
+    },
+    {
+      "kind": "section",
+      "note": "Integrated dual-location map cards with clean minimal pins and direct delivery action links against a soft gradient background."
+    }
+  ],
+  "technique_notes": [
+    "Full-bleed hero imagery featuring intimate, high-texture food photography with bold overlay typography set in massive heavy sans-serif type.",
+    "Implements GSAP to control smooth timeline animations, marquee banners, and entrance effects across scrolling sections.",
+    "Card components feature clean surface differentiation with subtle drop shadows and clear typographic hierarchy for location details and menus."
+  ],
+  "design_tokens": {
+    "palette": [
+      {
+        "hex": "#f3c0db",
+        "role": "background"
+      },
+      {
+        "hex": "#ffffff",
+        "role": "surface"
+      },
+      {
+        "hex": "#000000",
+        "role": "text"
+      }
+    ],
+    "fonts": [
+      {
+        "family": "similar-to:Inter",
+        "role": "body"
+      },
+      {
+        "family": "similar-to:Impact",
+        "role": "heading"
+      }
+    ],
+    "type_scale": "oversized heavy italic display hero (~6x body) with compact tracking on navigation labels",
+    "radius": "sharp corners across cards and containers",
+    "spacing": "very airy hero sections with dense, structured grid layouts for menu items and locations"
+  },
+  "standout": "The site blends raw, authentic food journalism photography with striking pastel-and-black brutalist typography to create an unforgettable, highly visceral brand experience.",
+  "animation_tech": [
+    "css-keyframes",
+    "gsap"
+  ],
+  "status": "proposed"
+}
