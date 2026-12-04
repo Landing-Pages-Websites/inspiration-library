@@ -1,0 +1,115 @@
+{
+  "id": "siteinspire-t-able-org-dd5948",
+  "source": {
+    "url": "https://www.t-able.org/en",
+    "gallery": "siteinspire",
+    "harvest_date": "2026-12-04"
+  },
+  "screenshot": {
+    "full": "shots/_proposed/siteinspire-t-able-org-dd5948.webp",
+    "scroll": [
+      "shots/_proposed/siteinspire-t-able-org-dd5948__scroll0.webp",
+      "shots/_proposed/siteinspire-t-able-org-dd5948__scroll1.webp",
+      "shots/_proposed/siteinspire-t-able-org-dd5948__scroll2.webp"
+    ],
+    "pages": [
+      {
+        "url": "https://www.t-able.org/en/about",
+        "full": "shots/_proposed/siteinspire-t-able-org-dd5948__p2.webp"
+      },
+      {
+        "url": "https://www.t-able.org/en/podcast",
+        "full": "shots/_proposed/siteinspire-t-able-org-dd5948__p3.webp"
+      }
+    ]
+  },
+  "scope": "multi-page",
+  "tags": {
+    "industry": [
+      "culture",
+      "food-and-beverage",
+      "publishing"
+    ],
+    "mood": [
+      "editorial",
+      "minimal",
+      "bold"
+    ],
+    "archetype": [
+      "web-services-multipage"
+    ],
+    "awareness": [
+      "solution-aware"
+    ]
+  },
+  "patterns": [
+    {
+      "kind": "layout",
+      "note": "Deliberate asymmetric wireframe layouts using hand-drawn red line diagrams, connecting nodes, and editorial text blocks instead of rigid multi-column cards."
+    },
+    {
+      "kind": "type",
+      "note": "Massive outlined and filled serif display typography juxtaposed with clean monospace and sans-serif metadata labels."
+    },
+    {
+      "kind": "color",
+      "note": "Ultra-minimalist off-white and pure white background punctuated by vibrant editorial red (#ff0000) brand elements and stamp-like containers."
+    },
+    {
+      "kind": "motion",
+      "note": "Scroll-driven interactive reveals where diagrams, flavor descriptions, and episodic chapter lists unpack dynamically using GSAP timelines and pinned sections."
+    },
+    {
+      "kind": "section",
+      "note": "Immersive full-screen editorial intro sequences utilizing photography of local produce (onions) that transition into stark minimalist typographic brand statements."
+    }
+  ],
+  "technique_notes": [
+    "Utilize GSAP ScrollTrigger to coordinate complex SVG path drawing, connecting nodes, and staggered text reveals as the user scrolls down the page.",
+    "Implement full-bleed immersive imagery at the top of the viewport with minimalist fixed-position header navigation and bilingual support toggles.",
+    "Create interactive accordion chapters and horizontal scrolling carousels powered by Swiper to display media episodes and culinary features cleanly."
+  ],
+  "design_tokens": {
+    "palette": [
+      {
+        "hex": "#ffffff",
+        "role": "background"
+      },
+      {
+        "hex": "#fafafa",
+        "role": "surface"
+      },
+      {
+        "hex": "#1a1a1a",
+        "role": "text"
+      },
+      {
+        "hex": "#ff0000",
+        "role": "accent"
+      },
+      {
+        "hex": "#ffc8f9",
+        "role": "highlight"
+      }
+    ],
+    "fonts": [
+      {
+        "family": "similar-to:Akkrg Pro",
+        "role": "heading"
+      },
+      {
+        "family": "similar-to:Noto Sans TC",
+        "role": "body"
+      }
+    ],
+    "type_scale": "oversized hollow display headers (~6x body) with tiny uppercase metadata labels and generous line-height for editorial breathing room",
+    "radius": "subtle, featuring stamp-like rounded rectangular badge containers and sharp geometric borders",
+    "spacing": "very airy hero and section breaks paired with dense, structured grid layouts for content archives"
+  },
+  "standout": "The site blends traditional archival publication aesthetics with playful, hand-drawn wireframe diagrams and high-impact editorial typography, creating an immersive digital food culture magazine rather than a standard corporate landing page.",
+  "animation_tech": [
+    "gsap",
+    "swiper"
+  ],
+  "status": "proposed"
+}
